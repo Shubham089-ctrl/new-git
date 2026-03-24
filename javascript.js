@@ -39,17 +39,3 @@ function handleClick(event) {
   console.log("Button clicked!", event);
 }
 
-// Fetch data from API (dummy example)
-async function fetchData(url) {
-  try {
-    const response = await fetch(url);
-    const data = await response.json();
-    return data;
-  } catch (error) {
-    console.error("Error fetching data:", error);
-  }
-}
-
-// Print a random fact when script loads
-console.log(getRandomFact());
-console.log(greetUser(user));
