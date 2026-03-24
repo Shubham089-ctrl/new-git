@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Web Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+        }
+        .card {
+            background: #f5f5f5;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #667eea;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Random Page</h1>
+        
+        <div class="card">
+            <h2>About This Page</h2>
+            <p>This is a randomly generated webpage with some basic HTML structure and styling.</p>
+        </div>
+
+        <div class="card">
+            <h2>Features</h2>
+            <ul>
+                <li>Responsive design</li>
+                <li>Modern gradient background</li>
+                <li>Interactive buttons</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <button onclick="showAlert()">Click Me!</button>
+            <button onclick="changeColor()">Change Color</button>
+        </div>
+
+        <div class="card">
+            <h2>Footer</h2>
+            <p>&copy; 2026 Random Code Generation. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+    <script>
+        function showAlert() {
+            alert("You clicked the button!");
+        }
+
+        function changeColor() {
+            document.body.style.background = 
+                'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)';
+        }
+    </script>
+</body>
+</html>
